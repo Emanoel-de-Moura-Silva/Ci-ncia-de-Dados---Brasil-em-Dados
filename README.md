@@ -23,16 +23,27 @@ Os notebooks não baixam os arquivos automaticamente. Coloque os dados de origem
 ## Estrutura do projeto
 
 ```text
-.
 ├── data/
 │   ├── raw/
 │   │   ├── inep/
 │   │   │   └── divulgacao_anos_finais_municipios_2025.xlsx
 │   │   └── ibge/
-│   │       ├── ibge_municipios_censo_2022.csv
-│   │       └── ibge_escolaridade_censo_2022.csv
+│   │       ├── ibge_escolaridade_censo_2022.csv
+│   │       └── ibge_municipios_censo_2022.csv
 │   └── processed/
+│       ├── brasil_em_dados_municipios.csv
+│       ├── educacao_municipios_2023.csv
+│       ├── municipios.csv
+│       ├── resultados_modelos_classicos.csv
+│       └── suplemento_cursos_tecnicos_2023.csv
 ├── figures/
+│   ├── ideb_por_faixa_de_renda.png
+│   ├── matriz_correlacao_spearman.png
+│   ├── municipios_componentes_pca.png
+│   ├── pesos_componentes_pca.png
+│   ├── populacao_versus_ideb.png
+│   ├── renda_versus_ideb.png
+│   └── variancia_explicada_pca.png
 ├── notebooks/
 │   ├── 01_preparacao_dos_dados.ipynb
 │   ├── 02_analise_exploratoria.ipynb
@@ -40,7 +51,7 @@ Os notebooks não baixam os arquivos automaticamente. Coloque os dados de origem
 │   ├── 04_aprendizado_de_maquina.ipynb
 │   └── 05_redes_neurais.ipynb
 ├── report/
-│   └── relatorio_completo_ideb_2023.docx
+│   └── Relatório completo — Padrões municipais e resultados educacionais (IDEB 2023) (1).docx
 ├── requirements.txt
 └── README.md
 ```
